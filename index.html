@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>workwith – skriv dig på ventelisten</title>
+  <meta name="description" content="workwith er en ny dansk app, hvor jobsøgende og virksomheder matcher. Skriv dig på ventelisten.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <a class="logo" href="./">
+    <svg viewBox="0 0 130 96" aria-hidden="true">
+      <path d="M8 36h18M2 50h22M10 64h16" stroke="#2B59C3" stroke-width="7" stroke-linecap="round"/>
+      <rect x="40" y="14" width="46" height="62" rx="10" fill="#8FB0FF" transform="rotate(-19 63 45)"/>
+      <rect x="66" y="18" width="46" height="62" rx="10" fill="#FF5B2E" transform="rotate(19 89 49)"/>
+      <path d="M77 49l9 10 18-19" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" transform="rotate(8 89 49)"/>
+    </svg>
+    <span>work<b>with</b></span>
+  </a>
+
+  <h1>Swipe dig til dit næste job.</h1>
+  <p>workwith er en ny app, hvor jobsøgende og virksomheder swiper, matcher og skriver sammen. Vi er et startup, og appen er ikke lanceret endnu.</p>
+
+  <form id="form">
+    <label>E-mail
+      <input type="email" name="email" autocomplete="email" maxlength="254" required>
+    </label>
+    <label>Hjemby
+      <input type="text" name="home_town" autocomplete="address-level2" maxlength="80" required>
+    </label>
+    <label class="consent">
+      <input type="checkbox" name="consent" required>
+      <span id="consent-text">Ja, skriv mig på ventelisten. workwith må sende mig e-mail, når appen lancerer, og markedsføring om workwith (nyheder, tilbud og invitationer). Jeg kan altid melde mig fra. Jeg er mindst 15 år.</span>
+    </label>
+    <button type="submit">Skriv mig på ventelisten</button>
+    <p class="error" id="error" role="alert" hidden></p>
+  </form>
+
+  <div class="done" id="done" role="status" hidden>
+    <strong>Du er på ventelisten!</strong>
+    <p>Vis denne skærm og få din kakao.</p>
+  </div>
+
+  <footer><a href="privatliv.html">Sådan behandler vi dine oplysninger</a></footer>
+</main>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
