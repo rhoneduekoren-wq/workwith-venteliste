@@ -35,9 +35,9 @@ ul { padding-left: 1.2rem; }
 .done .watch svg { fill: #fff; }
 .player { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: transparent; overflow: hidden; }
 .player[open] { display: flex; align-items: center; justify-content: center; transform-origin: var(--ox, 50%) var(--oy, 50%); animation: grow .38s cubic-bezier(.2,.8,.2,1); }
-.player::backdrop { background: #F6F3EE; }
+.player::backdrop { background: #F7F2EF; } /* = the video background after encoding */
 .player[open]::backdrop { animation: fade .38s ease-out; }
-.player video { display: block; max-width: 100%; max-height: 100%; aspect-ratio: 9 / 16; background: var(--bg); }
+.player video { display: block; max-width: 100%; max-height: 100%; aspect-ratio: 9 / 16; background: #F7F2EF; }
 @media (min-width: 600px) { .player video { height: 92dvh; border-radius: 22px; box-shadow: 0 20px 60px rgba(31,63,154,.18); } }
 .player-close { position: fixed; top: max(.75rem, env(safe-area-inset-top)); right: .75rem; width: 2.75rem; height: 2.75rem; padding: 0; border-radius: 50%; background: rgba(31,63,154,.1); display: flex; align-items: center; justify-content: center; }
 .player-close svg { width: 1.25rem; height: 1.25rem; stroke: #1F3F9A; stroke-width: 2.6; stroke-linecap: round; }
