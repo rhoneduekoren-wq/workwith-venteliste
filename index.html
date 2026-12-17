@@ -30,6 +30,7 @@
 
   <h1>Swipe dig til dit næste job.</h1>
   <p>workwith er en ny app, hvor jobsøgende og virksomheder swiper, matcher og skriver sammen. Vi er et startup, og appen er ikke lanceret endnu.</p>
+  <button type="button" class="watch" data-video><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Se hvordan det fungerer</button>
 
   <form id="form">
     <label>E-mail
@@ -49,11 +50,17 @@
   <div class="done" id="done" role="status" hidden>
     <strong>Du er på ventelisten!</strong>
     <p>Vis denne skærm og få din kakao.</p>
+    <button type="button" class="watch" data-video><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Se hvordan det fungerer</button>
   </div>
 
   <footer><a href="privatliv.html">Sådan behandler vi dine oplysninger</a></footer>
 </main>
+<dialog class="player" id="player" aria-label="Sådan fungerer workwith">
+  <video id="video" src="video/workwith.mp4" poster="video/poster.jpg" playsinline preload="metadata"></video>
+  <button type="button" class="player-close" id="player-close" aria-label="Luk videoen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</dialog>
 <script src="config.js"></script>
 <script src="app.js"></script>
+<script src="player.js"></script>
 </body>
 </html>

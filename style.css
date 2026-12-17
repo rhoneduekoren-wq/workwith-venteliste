@@ -27,3 +27,20 @@ input:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid 
 footer { margin-top: 2rem; font-size: .8rem; }
 h2 { font-size: 1.05rem; margin: 1.5rem 0 .35rem; }
 ul { padding-left: 1.2rem; }
+
+/* "Se hvordan det fungerer" and the video overlay */
+.watch { display: inline-flex; align-items: center; gap: .5rem; width: auto; margin-top: 1rem; padding: .65rem 1.1rem; font-size: .95rem; color: var(--navy); background: #fff; border: 1.5px solid #cfd6ec; border-radius: 999px; }
+.watch svg { width: 1rem; height: 1rem; fill: var(--orange); }
+.done .watch { color: #fff; background: transparent; border-color: rgba(255,255,255,.5); }
+.done .watch svg { fill: #fff; }
+.player { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: transparent; overflow: hidden; }
+.player[open] { display: flex; align-items: center; justify-content: center; transform-origin: var(--ox, 50%) var(--oy, 50%); animation: grow .38s cubic-bezier(.2,.8,.2,1); }
+.player::backdrop { background: #F6F3EE; }
+.player[open]::backdrop { animation: fade .38s ease-out; }
+.player video { display: block; max-width: 100%; max-height: 100%; aspect-ratio: 9 / 16; background: var(--bg); }
+@media (min-width: 600px) { .player video { height: 92dvh; border-radius: 22px; box-shadow: 0 20px 60px rgba(31,63,154,.18); } }
+.player-close { position: fixed; top: max(.75rem, env(safe-area-inset-top)); right: .75rem; width: 2.75rem; height: 2.75rem; padding: 0; border-radius: 50%; background: rgba(31,63,154,.1); display: flex; align-items: center; justify-content: center; }
+.player-close svg { width: 1.25rem; height: 1.25rem; stroke: #1F3F9A; stroke-width: 2.6; stroke-linecap: round; }
+@keyframes grow { from { transform: scale(.12); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes fade { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .player[open], .player[open]::backdrop { animation: none; } }
